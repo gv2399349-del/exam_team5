@@ -1,12 +1,13 @@
 
-body {
-    min-height: 100vh;
-    background: linear-gradient(135deg, #edf1e8 0%, #f8faf7 55%, #e7eee4 100%);
+:root {
+    --green: #78a92a;
     color: #2f3631;
 }
 
 main {
-    max-width: 920px;
+    width: 100%;
+    max-width: none;
+    margin: 0;
 }
 
 .navbar {
