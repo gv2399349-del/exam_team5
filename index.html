@@ -1,11 +1,140 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="description" content="Minecraft — світ блоків, пригод і нескінченної творчості. Дізнайтеся більше про гру та її світи.">
+    <title>Minecraft — Світ без меж</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-    
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top main-navbar" aria-label="Головна навігація">
+        <div class="container">
+            <a class="navbar-brand brand-mark" href="./index.html" aria-label="Minecraft — головна">
+                <span class="brand-cube" aria-hidden="true"></span>
+                MINECRAFT
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Відкрити меню">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="./index.html">Головна</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./pages/about.html">Про гру</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./pages/facts.html">Факти</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./pages/gallery.html">Галерея</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./pages/contact.html">Контакти</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-sky">
+            <span class="pixel-cloud cloud-one"></span>
+            <span class="pixel-cloud cloud-two"></span>
+        </div>
+        <div class="container hero-content">
+            <div class="row align-items-center min-vh-100 py-5">
+                <div class="col-lg-7">
+                    <p class="eyebrow reveal">Твій світ. Твої правила.</p>
+                    <h1 class="display-2 fw-bold reveal">Будуй.<br><span>Досліджуй.</span><br>Виживай.</h1>
+                    <p class="hero-text reveal">Відкрий світ Minecraft — місце, де кожен блок стає частиною твоєї власної пригоди.</p>
+                    <div class="d-flex flex-wrap gap-3 reveal">
+                        <a class="btn btn-minecraft btn-lg" href="./pages/about.html">Почати пригоду</a>
+                        <a class="btn btn-outline-light btn-lg" href="./pages/gallery.html">Переглянути світ</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-ground" aria-hidden="true">
+            <span class="ground-block block-one"></span>
+            <span class="ground-block block-two"></span>
+            <span class="ground-block block-three"></span>
+        </div>
+    </header>
+
+    <main>
+        <section class="section-padding intro-section">
+            <div class="container">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-6 reveal">
+                        <p class="section-kicker">Нескінченний світ</p>
+                        <h2 class="section-title">Створюй все, про що мрієш</h2>
+                        <p class="section-copy">Minecraft поєднує дослідження, будівництво та виживання. Досліджуй біоми, добувай ресурси та перетворюй ідеї на величезні світові проєкти.</p>
+                        <a class="text-link" href="./pages/about.html">Дізнатися більше <span aria-hidden="true">→</span></a>
+                    </div>
+                    <div class="col-lg-6 reveal">
+                        <div class="world-panel">
+                            <div class="world-sun" aria-hidden="true"></div>
+                            <div class="world-tree" aria-hidden="true"><i></i></div>
+                            <div class="world-mountain" aria-hidden="true"></div>
+                            <div class="world-ground" aria-hidden="true"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding modes-section">
+            <div class="container">
+                <div class="text-center mx-auto section-heading reveal">
+                    <p class="section-kicker">Обери свій шлях</p>
+                    <h2 class="section-title">Ігрові режими</h2>
+                </div>
+                <div class="row g-4 mt-2">
+                    <article class="col-md-6 col-lg-4 reveal">
+                        <div class="mode-card h-100">
+                            <div class="mode-icon mode-icon-green" aria-hidden="true">▦</div>
+                            <h3>Виживання</h3>
+                            <p>Добувай ресурси, майнуй спорядження та виживай у небезпечному світі.</p>
+                            <a href="./pages/about.html" class="card-link" aria-label="Докладніше про режим виживання">Докладніше →</a>
+                        </div>
+                    </article>
+                    <article class="col-md-6 col-lg-4 reveal">
+                        <div class="mode-card h-100">
+                            <div class="mode-icon mode-icon-gold" aria-hidden="true">◆</div>
+                            <h3>Творчість</h3>
+                            <p>Отримай необмежені ресурси та створюй масштаби, які обмежені лише фантазією.</p>
+                            <a href="./pages/gallery.html" class="card-link" aria-label="Переглянути творчі проєкти">Переглянути →</a>
+                        </div>
+                    </article>
+                    <article class="col-md-12 col-lg-4 reveal">
+                        <div class="mode-card h-100">
+                            <div class="mode-icon mode-icon-red" aria-hidden="true">⚔</div>
+                            <h3>Пригоди</h3>
+                            <p>Досліджуй побудовані світи, проходь випробування та відкривай таємниці.</p>
+                            <a href="./pages/facts.html" class="card-link" aria-label="Цікаві факти про пригоди">Цікаві факти →</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-panel reveal">
+                    <div>
+                        <p class="section-kicker">Настав час вирушати</p>
+                        <h2>Який світ ти створиш наступним?</h2>
+                    </div>
+                    <a class="btn btn-minecraft btn-lg" href="./pages/gallery.html">Відкрити галерею</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+                <a class="navbar-brand brand-mark mb-0" href="./index.html"><span class="brand-cube" aria-hidden="true"></span>MINECRAFT</a>
+                <p class="mb-0 footer-copy">Фан-сайт про світ блоків та пригод.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
 </body>
 </html>
