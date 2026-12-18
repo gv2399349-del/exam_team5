@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Залиште відгук про сайт Minecraft.">
+    <title>Відгук — Minecraft</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top main-navbar" aria-label="Головна навігація">
+        <div class="container">
+            <a class="navbar-brand brand-mark" href="../index.html" aria-label="Minecraft — головна">
+                <span class="brand-cube" aria-hidden="true"></span>
+                MINECRAFT
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Відкрити меню">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Головна</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./about.html">Про гру</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./gallery.html">Галерея</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./facts.html">Цікаві факти</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="./contact.html">Відгук</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="contact-section section-space">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8 col-xl-7">
+                        <div class="contact-heading text-center">
+                            <span class="section-label">Нам важлива твоя думка</span>
+                            <h1>Залишити відгук</h1>
+                            <p>Поділися враженнями про сайт і оціни свою подорож світом Minecraft.</p>
+                        </div>
+
+                        <form class="contact-form" action="#" method="post">
+                            <div class="mb-4">
+                                <label for="name" class="form-label">Ім’я</label>
+                                <input type="text" class="form-control" id="name" name="name"
+                                       autocomplete="name" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="email" name="email"
+                                       autocomplete="email" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="rating" class="form-label">Оцінка сайту</label>
+                                <select class="form-select" id="rating" name="rating" required>
+                                    <option value="" selected disabled>Оберіть оцінку</option>
+                                    <option value="5">5 — Чудово</option>
+                                    <option value="4">4 — Добре</option>
+                                    <option value="3">3 — Нормально</option>
+                                    <option value="2">2 — Можна краще</option>
+                                    <option value="1">1 — Потребує покращення</option>
+                                </select>
+                            </div>
+                            <div class="mb-4">
+                                <label for="message" class="form-label">Повідомлення</label>
+                                <textarea class="form-control" id="message" name="message" rows="5"
+                                          required></textarea>
+                            </div>
+                            <div class="form-check mb-4">
+                                <input class="form-check-input" type="checkbox" id="consent" name="consent" required>
+                                <label class="form-check-label" for="consent">
+                                    Погоджуюся на обробку наданих даних
+                                </label>
+                            </div>
+                            <button type="submit" class="btn btn-minecraft">Надіслати</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row gy-4 align-items-start">
+                <div class="col-lg-5">
+                    <a class="navbar-brand brand-mark footer-brand" href="../index.html">
+                        <span class="brand-cube" aria-hidden="true"></span>
+                        MINECRAFT
+                    </a>
+                    <p>Фан-сайт про творчість, пригоди та спільноти навколо світу блоків.</p>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <h3>Сайт</h3>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Головна</a></li>
+                        <li><a href="./about.html">Про гру</a></li>
+                        <li><a href="./gallery.html">Галерея</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-4">
+                    <h3>Інше</h3>
+                    <ul class="footer-links">
+                        <li><a href="./facts.html">Цікаві факти</a></li>
+                        <li><a href="./contact.html">Відгук</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Minecraft Fan Website</span>
+                <span>Світ без меж</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelector(".contact-form").addEventListener("submit", (event) => {
+            event.preventDefault();
+        });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>
