@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Search and explore Minecraft mobs, including peaceful creatures, hostile mobs, bosses, Steve, and Alex.">
+    <title>Mob Index | Blockworld Field Guide</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/mobs.js" defer></script>
+</head>
+<body class="index-page">
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Blockworld Field Guide home">
+            <span class="brand-mark" aria-hidden="true">B</span>
+            <span>BLOCKWORLD <span class="brand-light">FIELD GUIDE</span></span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a class="nav-link" href="index.html">Home</a>
+            <a class="nav-link active" href="mobs.html" aria-current="page">Mob index</a>
+            <a class="nav-link" href="versions.html">Versions</a>
+            <a class="nav-button" href="#mob-grid">Explore mobs <span aria-hidden="true">↘</span></a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="index-hero">
+            <div class="index-hero-copy">
+                <a class="back-link" href="index.html"><span aria-hidden="true">←</span> BACK TO HOME</a>
+                <p class="eyebrow"><span class="eyebrow-dot"></span> THE COMPLETE FIELD GUIDE</p>
+                <h1>Meet the <span>mobs.</span></h1>
+                <p class="hero-intro">A world-by-world directory of Minecraft's creatures, from friendly faces to formidable foes. Steve and Alex are here, too.</p>
+            </div>
+            <div class="index-stamp" aria-label="Field notes from the Overworld">
+                <span class="stamp-top">FIELD NOTES</span>
+                <span class="stamp-icon" aria-hidden="true">✳</span>
+                <span class="stamp-bottom">OVERWORLD • NETHER • END</span>
+            </div>
+        </section>
+
+        <section class="catalog-section" id="catalog-section" aria-label="Minecraft mob catalog" aria-labelledby="tab-mobs">
+            <div class="collection-tabs" role="tablist" aria-label="Field guide sections">
+                <button class="collection-tab active" id="tab-mobs" type="button" role="tab" aria-selected="true" aria-controls="mob-grid" data-collection="mobs">Mobs <span data-view-count="mobs"></span></button>
+                <button class="collection-tab" id="tab-mechanics" type="button" role="tab" aria-selected="false" aria-controls="mob-grid" data-collection="mechanics">Game mechanics <span data-view-count="mechanics"></span></button>
+                <button class="collection-tab" id="tab-blocks" type="button" role="tab" aria-selected="false" aria-controls="mob-grid" data-collection="blocks">Blocks <span data-view-count="blocks"></span></button>
+                <button class="collection-tab" id="tab-items" type="button" role="tab" aria-selected="false" aria-controls="mob-grid" data-collection="items">Items <span data-view-count="items"></span></button>
+            </div>
+            <div class="catalog-topline">
+                <div>
+                    <p class="eyebrow" id="catalog-eyebrow">THE CREATURE CATALOG</p>
+                    <h2 id="catalog-heading">Find your next encounter.</h2>
+                </div>
+                <p class="catalog-count"><span id="result-count">0</span> <span id="result-label">creatures</span></p>
+            </div>
+            <div class="catalog-controls">
+                <label class="search-box">
+                    <span class="search-icon" aria-hidden="true">⌕</span>
+                    <span class="visually-hidden" id="search-label">Search the field guide</span>
+                    <input id="mob-search" type="search" aria-labelledby="search-label" placeholder="Search the field guide..." autocomplete="off">
+                    <kbd>/</kbd>
+                </label>
+                <div class="filter-list" role="group" aria-label="Filter by mob type">
+                    <button class="filter-button selected" type="button" data-category="All" aria-pressed="true">All <span data-filter-count="All"></span></button>
+                    <button class="filter-button" type="button" data-category="Passive" aria-pressed="false">Peaceful <span data-filter-count="Passive"></span></button>
+                    <button class="filter-button" type="button" data-category="Neutral" aria-pressed="false">Neutral <span data-filter-count="Neutral"></span></button>
+                    <button class="filter-button" type="button" data-category="Hostile" aria-pressed="false">Hostile <span data-filter-count="Hostile"></span></button>
+                    <button class="filter-button" type="button" data-category="Boss" aria-pressed="false">Boss <span data-filter-count="Boss"></span></button>
+                    <button class="filter-button" type="button" data-category="Player" aria-pressed="false">Players <span data-filter-count="Player"></span></button>
+                </div>
+            </div>
+            <p class="catalog-note" id="catalog-note">Variants such as colors, biomes, and villager professions are grouped with their base mob.</p>
+            <div class="collection-status" id="collection-status" role="status" aria-live="polite" hidden>
+                <span id="collection-status-message"></span>
+                <button class="retry-button" id="retry-collection" type="button" hidden>Try again</button>
+            </div>
+            <div class="mob-grid" id="mob-grid" aria-live="polite"></div>
+            <div class="empty-state" id="empty-state" hidden>
+                <span aria-hidden="true">⌕</span>
+                <h3 id="empty-heading">No mobs found</h3>
+                <p>Try a different name or category.</p>
+            </div>
+        </section>
+
+        <aside class="source-note">
+            <span aria-hidden="true">✦</span>
+            <p>Unofficial fan-made guide. Catalog names and game art are from the <a href="https://minecraft.wiki/" target="_blank" rel="noopener noreferrer">Minecraft Wiki</a>. Mobs, blocks, items, and mechanics follow its Java Edition catalog; retired, upcoming, joke, and add-on content is excluded.</p>
+        </aside>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">B</span>
+            <span>BLOCKWORLD <span class="brand-light">FIELD GUIDE</span></span>
+        </a>
+        <p>Minecraft is a trademark of Mojang Studios. Not an official Minecraft product.</p>
+        <a class="footer-top" href="#">Back to top ↑</a>
+    </footer>
+</body>
+</html>

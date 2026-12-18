@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Follow Minecraft Java Edition from its first 2009 prototypes to the latest 2026 release, with highlights from every major update.">
+    <title>Version History | Blockworld Field Guide</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/version-history.js" defer></script>
+</head>
+<body class="index-page version-page">
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Blockworld Field Guide home">
+            <span class="brand-mark" aria-hidden="true">B</span>
+            <span>BLOCKWORLD <span class="brand-light">FIELD GUIDE</span></span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a class="nav-link" href="index.html">Home</a>
+            <a class="nav-link" href="mobs.html">Mob index</a>
+            <a class="nav-link active" href="versions.html" aria-current="page">Versions</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="index-hero version-hero">
+            <div class="index-hero-copy">
+                <a class="back-link" href="index.html"><span aria-hidden="true">←</span> BACK TO HOME</a>
+                <p class="eyebrow"><span class="eyebrow-dot"></span> THE JAVA EDITION TIMELINE</p>
+                <h1>Every update.<br><span>One world.</span></h1>
+                <p class="hero-intro">Travel from Minecraft's first experiments in 2009 to the newest release. See the big features that changed the game along the way.</p>
+            </div>
+            <div class="index-stamp" aria-label="Minecraft Java Edition milestones from 2009 through 2026">
+                <span class="stamp-top">VERSION LOG</span>
+                <span class="stamp-icon" aria-hidden="true">▦</span>
+                <span class="stamp-bottom">2009 - 2026</span>
+            </div>
+        </section>
+
+        <section class="history-section" id="timeline" aria-labelledby="history-heading">
+            <div class="history-heading">
+                <div>
+                    <p class="eyebrow">FROM THE FIRST BLOCKS TO NOW</p>
+                    <h2 id="history-heading">The update timeline</h2>
+                    <p class="history-intro">Major Java Edition releases and content drops, in chronological order. Search by version, update name, or feature.</p>
+                </div>
+                <p class="history-count" id="history-count" role="status" aria-live="polite"></p>
+            </div>
+
+            <div class="history-controls">
+                <label class="search-box history-search">
+                    <span class="search-icon" aria-hidden="true">⌕</span>
+                    <span class="visually-hidden">Search version history</span>
+                    <input id="history-search" type="search" placeholder="Search versions and additions..." autocomplete="off">
+                    <kbd>/</kbd>
+                </label>
+                <div class="history-filters" role="group" aria-label="Filter timeline by release type">
+                    <button class="filter-button history-filter selected" type="button" data-era="all" aria-pressed="true">All</button>
+                    <button class="filter-button history-filter" type="button" data-era="early" aria-pressed="false">Early development</button>
+                    <button class="filter-button history-filter" type="button" data-era="major" aria-pressed="false">Full releases</button>
+                    <button class="filter-button history-filter" type="button" data-era="drop" aria-pressed="false">Game drops</button>
+                    <button class="filter-button history-filter" type="button" data-era="hotfix" aria-pressed="false">Hotfixes</button>
+                </div>
+            </div>
+
+            <div class="history-timeline" id="history-timeline" aria-live="polite"></div>
+            <div class="history-empty" id="history-empty" hidden>
+                <span aria-hidden="true">⌕</span>
+                <h3>No matching updates</h3>
+                <p>Try a different version number, update name, or feature.</p>
+            </div>
+        </section>
+
+        <aside class="source-note history-source-note">
+            <span aria-hidden="true">✦</span>
+            <p>This is an unofficial Java Edition highlight timeline, current through 26.4.1 (December 17, 2026). It focuses on major additions and omits snapshots and most bug-fix-only patches. Read the <a href="https://minecraft.wiki/w/Java_Edition_version_history" target="_blank" rel="noopener noreferrer">Minecraft Wiki version history</a> for more detail, or check the <a href="https://aka.ms/MCChangelogs" target="_blank" rel="noopener noreferrer">official Minecraft changelogs</a>.</p>
+        </aside>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">B</span>
+            <span>BLOCKWORLD <span class="brand-light">FIELD GUIDE</span></span>
+        </a>
+        <p>Minecraft is a trademark of Mojang Studios. Not an official Minecraft product.</p>
+        <a class="footer-top" href="#">Back to top ↑</a>
+    </footer>
+</body>
+</html>
