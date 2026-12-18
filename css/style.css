@@ -1,3 +1,99 @@
+abouthtml
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #edf1e8 0%, #f8faf7 55%, #e7eee4 100%);
+    color: #2f3631;
+}
+
+main {
+    max-width: 920px;
+}
+
+.navbar {
+    border-bottom: 1px solid #d6dfd2;
+    box-shadow: 0 3px 14px rgba(70, 91, 72, 0.08);
+}
+
+.navbar-brand {
+    color: #49634d !important;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+h1 {
+    color: #3f5d42;
+    font-weight: 750;
+    letter-spacing: -0.5px;
+}
+
+h2 {
+    color: #55705a;
+    font-weight: 700;
+}
+
+section {
+    background-color: #ffffff;
+    border: 1px solid #dde5da;
+    border-radius: 14px;
+    padding: 24px;
+    box-shadow: 0 8px 24px rgba(74, 96, 76, 0.08);
+}
+
+section img {
+    max-height: 420px;
+    border: 6px solid #edf2ea;
+    box-shadow: 0 10px 28px rgba(70, 91, 72, 0.14);
+}
+
+ul {
+    margin-bottom: 0;
+    padding-left: 1.25rem;
+}
+
+li {
+    margin-bottom: 7px;
+    padding-left: 4px;
+}
+
+li::marker {
+    color: #6f9173;
+}
+
+.table {
+    margin-bottom: 0;
+    overflow: hidden;
+    border-color: #dce4d8;
+}
+
+.table th {
+    background-color: #edf2ea;
+    color: #455a48;
+}
+
+.table td,
+.table th {
+    padding: 12px 14px;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f2f6ef;
+}
+
+@media (max-width: 576px) {
+    main {
+        padding-top: 2rem !important;
+    }
+
+    section {
+        padding: 18px;
+        border-radius: 10px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+}
+=======
 :root {
     --green: #78a92a;
     --green-dark: #3d6824;
@@ -424,3 +520,4 @@ a { text-decoration: none; }
         flex-direction: column;
     }
 }
+develop
